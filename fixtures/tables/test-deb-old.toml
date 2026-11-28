@@ -1,0 +1,22 @@
+# Hand-made, frozen test data. It is not a snapshot of any distribution.
+id = "test-deb-old"
+family = "deb"
+date = "2026-11-27"
+revision = "hand-made test data"
+
+[arch.x86_64]
+glibc = "2.31"
+
+[arch.x86_64.nodes]
+"libc.so.6" = ["GLIBC_2.2.5"]
+"libm.so.6" = ["GLIBC_2.2.5"]
+
+[arch.x86_64.sonames]
+"libc.so.6" = ["libc6"]
+"libm.so.6" = ["libc6"]
+"libX11.so.6" = ["libx11-6"]
+"libX11-xcb.so.1" = ["libx11-xcb1"]
+"libxcb.so.1" = ["libxcb1"]
+
+[arch.x86_64.depends]
+libx11-6 = ["libxcb1"]

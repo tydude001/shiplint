@@ -1,0 +1,28 @@
+# Hand-made, frozen test data. It is not a snapshot of any distribution.
+id = "test-deb-new"
+family = "deb"
+date = "2026-11-27"
+revision = "hand-made test data"
+
+[arch.x86_64]
+glibc = "2.39"
+
+[arch.x86_64.nodes]
+"libc.so.6" = ["GLIBC_2.2.5", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.38", "GLIBC_2.39"]
+"libm.so.6" = ["GLIBC_2.2.5", "GLIBC_2.35", "GLIBC_2.38"]
+
+[arch.x86_64.sonames]
+"libc.so.6" = ["libc6"]
+"libm.so.6" = ["libc6"]
+"libX11.so.6" = ["libx11-6"]
+"libX11-xcb.so.1" = ["libx11-xcb1"]
+"libxcb.so.1" = ["libxcb1"]
+"libasound.so.2" = ["libasound2t64"]
+"libnothing.so.1" = []
+
+[arch.x86_64.depends]
+libx11-6 = ["libxcb1"]
+libx11-xcb1 = ["libx11-6"]
+
+[arch.x86_64.provides]
+libasound2t64 = ["libasound2"]

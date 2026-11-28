@@ -1,0 +1,22 @@
+# Hand-made, frozen test data. It is not a snapshot of any distribution.
+# The same libraries under other package names, and a libX11 that pulls in nothing.
+id = "test-rpm-renamed"
+family = "rpm"
+date = "2026-11-27"
+revision = "hand-made test data"
+
+[arch.x86_64]
+glibc = "2.40"
+
+[arch.x86_64.nodes]
+"libc.so.6" = ["GLIBC_2.2.5", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.38", "GLIBC_2.39"]
+"libm.so.6" = ["GLIBC_2.2.5", "GLIBC_2.35", "GLIBC_2.38"]
+
+[arch.x86_64.sonames]
+"libc.so.6" = ["glibc"]
+"libm.so.6" = ["glibc"]
+"libX11.so.6" = ["libX11-6"]
+"libX11-xcb.so.1" = ["libX11-xcb1"]
+"libXrandr.so.2" = ["libXrandr2"]
+"libxcb.so.1" = ["libxcb1"]
+"libvulkan.so.1" = ["libvulkan1"]

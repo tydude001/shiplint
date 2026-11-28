@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "shiplint",
+    "version": "0.1.0"
+  },
+  "path": "fixtures/pkg/fixture-mime.rpm",
+  "sha256": "b80abab7efc6d4115105d9c2ec1526462034b9a830feac2cc59ef42c1e3aef47",
+  "format": "rpm",
+  "arch": "x86_64",
+  "compression": "gzip",
+  "relations": {
+    "requires": [],
+    "pre_depends": [],
+    "recommends": [],
+    "suggests": [],
+    "supplements": [],
+    "enhances": [],
+    "provides": [
+      "shiplint-fixture-mime = 1.0.0-1"
+    ],
+    "conflicts": [],
+    "obsoletes": [],
+    "breaks": [],
+    "replaces": []
+  },
+  "files": [
+    {
+      "path": "/usr/share/mime",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/share/mime/packages",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/share/mime/packages/fixture.xml",
+      "type": "file",
+      "mode": "0644",
+      "size": 234
+    }
+  ],
+  "elf": [],
+  "desktop": []
+}

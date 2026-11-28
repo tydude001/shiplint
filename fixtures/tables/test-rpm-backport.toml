@@ -1,0 +1,25 @@
+# Hand-made, frozen test data. It is not a snapshot of any distribution.
+# A glibc 2.34 that backports GLIBC_2.35 in libc and not in libm.
+id = "test-rpm-backport"
+family = "rpm"
+date = "2026-11-27"
+revision = "hand-made test data"
+
+[arch.x86_64]
+glibc = "2.34"
+
+[arch.x86_64.nodes]
+"libc.so.6" = ["GLIBC_2.2.5", "GLIBC_2.34", "GLIBC_2.35"]
+"libm.so.6" = ["GLIBC_2.2.5"]
+
+[arch.x86_64.sonames]
+"libc.so.6" = ["glibc"]
+"libm.so.6" = ["glibc"]
+"libX11.so.6" = ["libX11"]
+"libX11-xcb.so.1" = ["libX11-xcb"]
+"libXrandr.so.2" = ["libXrandr"]
+"libxcb.so.1" = ["libxcb"]
+"libvulkan.so.1" = ["vulkan-loader"]
+
+[arch.x86_64.depends]
+libX11 = ["libxcb"]

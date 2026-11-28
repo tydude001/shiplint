@@ -1,0 +1,1 @@
+GLIBC_2.39 { global: pidfd_spawnp; pidfd_getpid; local: *; };

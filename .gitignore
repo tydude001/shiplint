@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+# Corpus artifacts are fetched into ~/.cache/shiplint-corpus/, never committed.
+/corpus/cache/
+*.rpm
+*.deb
+*.AppImage
+!/fixtures/pkg/*.rpm
+!/fixtures/pkg/*.deb
+!/fixtures/pkg/*.AppImage
+!/fixtures/rules/pkg/*.rpm
+!/fixtures/rules/pkg/*.deb
+.env

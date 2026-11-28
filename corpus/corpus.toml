@@ -1,0 +1,607 @@
+# The replay corpus (PLAN § 5): the pinned inputs, and the findings expected of each.
+#
+# Release artifacts are fetched into ~/.cache/shiplint-corpus/ and never committed. Each sha256
+# was pinned on first fetch, after it matched the release's SHA256SUMS.txt. `corpus/compare.sh`
+# reads the [[artifact]] entries; `cargo xtask replay` reads the whole file.
+#
+# The [[case]] entries are the rows of PLAN § 5.2. Their expectations come from § 5.2 and the
+# lab results it cites, and are never edited to match what the tool prints.
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.19.1"
+file = "gridcraft-0.19.1-linux-x86_64.rpm"
+sha256 = "35f79163cab6d8a3ab2639e1bc6278f7bc9db7720b21c83822e98d086a2ebbba"
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.19.1"
+file = "gridcraft-0.19.1-linux-x86_64.deb"
+sha256 = "3e9b093ee3bed8b1f008ea56c8d60e6a96890e24317be2bbb93e431f3c9d8112"
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.19.1"
+file = "gridcraft-0.19.1-linux-x86_64.AppImage"
+sha256 = "5b1ce10ad6c7a2d389249dfd259010014a85fce1aa42c627fc4cda571671e221"
+
+[[artifact]]
+release = "https://github.com/storytold/cadcraft/releases/tag/v0.20.1"
+file = "cadcraft-0.20.1-linux-x86_64.rpm"
+sha256 = "7bb12cd08dfff992f215e81a56cfcbd5ebf135977f32b081ce07bbf79c89e378"
+
+[[artifact]]
+release = "https://github.com/storytold/craft-launcher/releases/tag/v0.6.1"
+file = "artcraft-launcher-0.6.1-linux-riscv64.deb"
+sha256 = "f007a21456dd4bd7c5819208e9a78574ab46a74ce515c0a566ac9a10a508d31a"
+
+[[artifact]]
+release = "https://github.com/storytold/craft-launcher/releases/tag/v0.6.1"
+file = "artcraft-launcher-0.6.1-linux-x86_64.deb"
+sha256 = "c265c625de944db403d39f706f4e277e530e6d9b8db9378a10d5c2f9ea81c3d7"
+
+[[artifact]]
+release = "https://github.com/storytold/deckcraft/releases/tag/v0.18.1"
+file = "deckcraft-0.18.1-linux-x86_64.rpm"
+sha256 = "b2808c4bbaf33b9b21dccf89fea7b56dc976ae4f9609a176886b9691ca52ea1b"
+
+[[artifact]]
+release = "https://github.com/storytold/deckcraft/releases/tag/v0.8.0"
+file = "deckcraft-0.8.0-linux-x86_64.rpm"
+sha256 = "7c5b37cecc74e426d521a8c992b983db1c2fd41a5707b4b5c2c2723f32a6e72e"
+
+[[artifact]]
+release = "https://github.com/storytold/designcraft/releases/tag/v0.8.0"
+file = "designcraft-0.8.0-linux-x86_64.rpm"
+sha256 = "7c4c6a3c78f383a46f7ebadea60ab4b5088e58169e3749d4a5aa6b8ee2fc2cb1"
+
+[[artifact]]
+release = "https://github.com/storytold/effectcraft/releases/tag/v0.9.2"
+file = "effectcraft-0.9.2-linux-x86_64.rpm"
+sha256 = "75335edee5ac140b4b10de342acb09f07c083c25a6b63d68af47a763323f6213"
+
+[[artifact]]
+release = "https://github.com/storytold/filmcraft/releases/tag/v0.10.0"
+file = "filmcraft-0.10.0-linux-riscv64.deb"
+sha256 = "c3c06defc68d5a517d28f759eb3dd2b4315618035ac6310807f68133d5e77252"
+
+[[artifact]]
+release = "https://github.com/storytold/filmcraft/releases/tag/v0.10.0"
+file = "filmcraft-0.10.0-linux-x86_64.deb"
+sha256 = "f1694bd7f399817b5c55cee41d03b30ff9ac0687bc2790630205c72a19278de6"
+
+[[artifact]]
+release = "https://github.com/storytold/filmcraft/releases/tag/v0.20.1"
+file = "filmcraft-0.20.1-linux-x86_64.rpm"
+sha256 = "aaeba6517c0d2a1fd97bcaa6debc433945ba82236ea56666b147b265bb04d890"
+
+[[artifact]]
+release = "https://github.com/storytold/filmcraft/releases/tag/v0.7.2"
+file = "filmcraft-0.7.2-linux-x86_64.rpm"
+sha256 = "75078cb75e4424ca44c043fffe9df9581461ab7ed4699bfd7303c50856e21b46"
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.6.1"
+file = "gridcraft-0.6.1-linux-x86_64.rpm"
+sha256 = "b4e9f740b11f94baa13c67f9e7acaa16bfe3c06fd8d93e576bfd9c79fc34b640"
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.8.0"
+file = "gridcraft-0.8.0-linux-x86_64.rpm"
+sha256 = "005b7c29381a43bf2d5a812e7d839d571f11b9605fd20981b3f1e5e35fb0b26d"
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.9.0"
+file = "gridcraft-0.9.0-linux-riscv64.deb"
+sha256 = "3cd6aebc9402896e0e609143f8bfaf64c8ec276cb745aca19ffcc4225dff7d0c"
+
+[[artifact]]
+release = "https://github.com/storytold/gridcraft/releases/tag/v0.9.0"
+file = "gridcraft-0.9.0-linux-x86_64.deb"
+sha256 = "74c72ba39b0b52087dcd99b59a391d3bf5b2ba3a21bb6229312c41c668bd9111"
+
+[[artifact]]
+release = "https://github.com/storytold/lightcraft/releases/tag/v0.7.1"
+file = "lightcraft-0.7.1-linux-x86_64.rpm"
+sha256 = "dced13fbe81bb9b016413879ad5cccf2295352d2b2149487053ebfac6925b099"
+
+[[artifact]]
+release = "https://github.com/storytold/pdfcraft/releases/tag/v0.7.1"
+file = "pdfcraft-0.7.1-linux-x86_64.rpm"
+sha256 = "4b6543e061b737bbe82b2942c1984a52a9815b5ca911242580d492d4827c1a27"
+
+[[artifact]]
+release = "https://github.com/storytold/photocraft/releases/tag/v0.23.1"
+file = "photocraft-0.23.1-linux-x86_64.rpm"
+sha256 = "6de9029b7ae426e3fff794840095b47471b16e0937086da22aa6178466c15636"
+
+[[artifact]]
+release = "https://github.com/storytold/photocraft/releases/tag/v0.8.2"
+file = "photocraft-0.8.2-linux-x86_64.rpm"
+sha256 = "6567164f10b5f61e18ceb16197f8caeb07755264e6b8d045216720be86ea8241"
+
+[[artifact]]
+release = "https://github.com/storytold/soundcraft/releases/tag/v0.10.0"
+file = "soundcraft-0.10.0-linux-riscv64.deb"
+sha256 = "1d58144e0449c929247a4261fc6c3fa42910692c1c5d4e1ae8da8e4565d45b09"
+
+[[artifact]]
+release = "https://github.com/storytold/soundcraft/releases/tag/v0.10.0"
+file = "soundcraft-0.10.0-linux-x86_64.deb"
+sha256 = "ef59026bde24e965c0e32a5c689dde7d2cc6bb2a1635ba6fc93bc61fdc4a50b7"
+
+[[artifact]]
+release = "https://github.com/storytold/soundcraft/releases/tag/v0.20.1"
+file = "soundcraft-0.20.1-linux-x86_64.rpm"
+sha256 = "9c7d4db0b9290c763b50add79d0dd283e1d6d8406d090f7690b778aa6e4dd1d2"
+
+[[artifact]]
+release = "https://github.com/storytold/soundcraft/releases/tag/v0.8.0"
+file = "soundcraft-0.8.0-linux-x86_64.rpm"
+sha256 = "013ff75cc68d883436573de2b93f7f20f588efd0001bd8d94ee010b2b46ac52c"
+
+[[artifact]]
+release = "https://github.com/storytold/vectorcraft/releases/tag/v0.10.0"
+file = "vectorcraft-0.10.0-linux-x86_64.rpm"
+sha256 = "bfc827746396686d266d42eee0b3734f0f1bf008bd4d456a826ee9dae3b4bf99"
+
+[[artifact]]
+release = "https://github.com/storytold/vectorcraft/releases/tag/v0.9.0"
+file = "vectorcraft-0.9.0-linux-x86_64.rpm"
+sha256 = "8092153c72b7d0356c47e574519eeeb27b20a513ad0b3268d84025420abaef42"
+
+[[artifact]]
+release = "https://github.com/storytold/wordcraft/releases/tag/v0.15.2"
+file = "wordcraft-0.15.2-linux-x86_64.rpm"
+sha256 = "52eaf8a09cb1a02e0d12e1c58d0fefed454cfa5869eb4ca1dd61bd50c1f5cc12"
+
+[[artifact]]
+release = "https://github.com/storytold/wordcraft/releases/tag/v0.16.0"
+file = "wordcraft-0.16.0-linux-x86_64.rpm"
+sha256 = "2d866267ed75da30e07367c37fdf546e3ffd766d0f565cda0295de44d2890bae"
+
+[[artifact]]
+release = "https://github.com/storytold/wordcraft/releases/tag/v0.7.0"
+file = "wordcraft-0.7.0-linux-x86_64.rpm"
+sha256 = "23624be24b1abcdb9271b3b3ae92a10048fa054a83772577b047ae914e89bf3c"
+
+[[artifact]]
+release = "https://github.com/storytold/wordcraft/releases/tag/v0.8.0"
+file = "wordcraft-0.8.0-linux-x86_64.rpm"
+sha256 = "de1533d5be560c9a9bada391acc7c8cab83a7bbd81c684dbc1a313ca7a7e93a6"
+
+# PR builds (PLAN § 5.1): a release RPM's files, packaged again with the nfpm.yaml and
+# postinst.sh of one commit. nfpm's output is not byte-stable, so the inputs are pinned.
+
+[nfpm]
+url = "https://github.com/goreleaser/nfpm/releases/download/v2.47.0/nfpm_2.47.0_Linux_x86_64.tar.gz"
+sha256 = "0660ca602b2d2d2ae4781a06c692b3eeb9d437ffea05b831d76e41f4a3188783"
+
+[[repack]]
+name = "vectorcraft-0.9.0@11f9fa1d"
+base = "vectorcraft-0.9.0-linux-x86_64.rpm"
+repository = "storytold/vectorcraft"
+pull = 1290
+commit = "11f9fa1d37141b4a2c5ca22476c5828ba0adc314"
+nfpm_yaml_sha256 = "7f821669de54bd6fc7dac2b69c500ba04786abada86861340c132bf6c8471d92"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "gridcraft-0.19.1@1def9aa2"
+base = "gridcraft-0.19.1-linux-x86_64.rpm"
+repository = "storytold/gridcraft"
+pull = 1323
+commit = "1def9aa2ecbd708a77264a46fa3efa9be1f442a6"
+nfpm_yaml_sha256 = "e5664256eb342d73454e75c0034530f13e92857b45de2d49c8c8df7d28368ced"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "deckcraft-0.18.1@8a9159a4"
+base = "deckcraft-0.18.1-linux-x86_64.rpm"
+repository = "storytold/deckcraft"
+pull = 735
+commit = "8a9159a4011f8fb34b74d04163a4a9d3e8a3a5f3"
+nfpm_yaml_sha256 = "86689b79463612b4972f8e96cec16a4ea483223c1b25828ae27037f7b0e5777e"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "cadcraft-0.20.1@04ed2f10"
+base = "cadcraft-0.20.1-linux-x86_64.rpm"
+repository = "storytold/cadcraft"
+pull = 1247
+commit = "04ed2f1013556393e83a170f0f132a5581bdb769"
+nfpm_yaml_sha256 = "c5b96ce0524a3886350d1f8ffd7a8ce121097063906eb196519531934372ff09"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "soundcraft-0.20.1@903bbf30"
+base = "soundcraft-0.20.1-linux-x86_64.rpm"
+repository = "storytold/soundcraft"
+pull = 564
+commit = "903bbf300619658c2c0fdc61103c5f1c4ee24bff"
+nfpm_yaml_sha256 = "9460b71cba116738430754ece621c81283885302f97da1148ccec47e6a1b3656"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "filmcraft-0.20.1@4136143c"
+base = "filmcraft-0.20.1-linux-x86_64.rpm"
+repository = "storytold/filmcraft"
+pull = 1901
+commit = "4136143c60f26f1214e9625126224804d6e9d133"
+nfpm_yaml_sha256 = "0f6c20de89d9da9b312a89156a6c677126cef8efd072d9948bcce52e13be240d"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "gridcraft-0.19.1@b1099a74"
+base = "gridcraft-0.19.1-linux-x86_64.rpm"
+repository = "storytold/gridcraft"
+pull = 1323
+commit = "b1099a746b74ddcddd7221d571a43340004cf572"
+nfpm_yaml_sha256 = "59b99634b50fc1431d481b642caf86cf8dc2df20344edaffad98b6b8948d749f"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "deckcraft-0.18.1@f41ae047"
+base = "deckcraft-0.18.1-linux-x86_64.rpm"
+repository = "storytold/deckcraft"
+pull = 735
+commit = "f41ae047009c4c59f8425d60045ff8351c00ce74"
+nfpm_yaml_sha256 = "6eac5d0ceafa9a6d0d55bc447dce6f05dd64a576389bb27d5ec9ba46d23db807"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "cadcraft-0.20.1@74f87490"
+base = "cadcraft-0.20.1-linux-x86_64.rpm"
+repository = "storytold/cadcraft"
+pull = 1247
+commit = "74f87490a717239bc9a7456310fbbe6caa7d3186"
+nfpm_yaml_sha256 = "f9115546b042d9998a66e165eac19444404552325252624e222b3189fdf841b8"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "soundcraft-0.20.1@949dba0f"
+base = "soundcraft-0.20.1-linux-x86_64.rpm"
+repository = "storytold/soundcraft"
+pull = 564
+commit = "949dba0f900c0cc7cde92d1cfd7dfe227b5e2ecc"
+nfpm_yaml_sha256 = "1711f0bcbe5bf790b4605bbd4767879f1c6ffccbfdbcadd82ca8ece66f07d420"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "filmcraft-0.20.1@46a8d48e"
+base = "filmcraft-0.20.1-linux-x86_64.rpm"
+repository = "storytold/filmcraft"
+pull = 1901
+commit = "46a8d48e571f7d867a98b5ab3ed7c72752aa8b81"
+nfpm_yaml_sha256 = "3e48d138ade80be3de49587f8ccff2692a79f144efe9bb54262509c5a39a0dc1"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+[[repack]]
+name = "photocraft-0.23.1@58ed6f70"
+base = "photocraft-0.23.1-linux-x86_64.rpm"
+repository = "storytold/photocraft"
+pull = 5686
+commit = "58ed6f70b7866227d970760dbae8a66dbc31d520"
+nfpm_yaml_sha256 = "d040b7fd37b46e0721dd7edff5bb41d39973fcfbb2e7dbe7a7d22d8bfb2a04dc"
+postinst_sha256 = "dd71f9ebaae3a82d0e7c917630b456fd1f6b4bc55c238d9973d7c86fefd57440"
+
+# The rows of PLAN § 5.2.
+#
+# artifacts  release file names, or [[repack]] names
+# complete   codes for which `expect` (with `unsettled`) is the whole answer on these artifacts:
+#            any other finding with that code is a mismatch
+# expect     findings that must be there; without `subject`, any subject of that code
+# forbid     findings that must not be there
+# unsettled  findings the evidence does not decide
+#
+# The rows on one artifact add up. A finding no row asks about is unasserted. No row of § 5.2
+# is about SL204, so it is always unasserted.
+
+
+# SL103: DT_NEEDED
+
+[[case]]
+row = "SL103: release vectorcraft 0.9.0 rpm"
+source = "10-11-vectorcraft-1275"
+artifacts = ["vectorcraft-0.9.0-linux-x86_64.rpm"]
+complete = ["SL103"]
+expect = [
+    { code = "SL103", subject = "libc.so.6" },
+    { code = "SL103", subject = "libm.so.6" },
+    { code = "SL103", subject = "libgcc_s.so.1" },
+]
+
+[[case]]
+row = "SL103: repack vectorcraft 0.9.0 @ 11f9fa1d, none"
+source = "10-11-vectorcraft-1290"
+artifacts = ["vectorcraft-0.9.0@11f9fa1d"]
+complete = ["SL103"]
+
+[[case]]
+row = "SL103: the five 11-13 repacks, none"
+source = "11-13-install"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "filmcraft-0.20.1@4136143c",
+]
+complete = ["SL103"]
+
+# SL104 and SL105: dlopen
+
+[[case]]
+row = "dlopen: the five 11-13 repacks"
+source = "11-18-loaded-libs, 11-18-x11-start"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "filmcraft-0.20.1@4136143c",
+]
+complete = ["SL104", "SL105"]
+expect = [
+    { code = "SL104", subject = "libxkbcommon-x11.so.0" },
+    { code = "SL104", subject = "libX11-xcb.so.1" },
+    { code = "SL104", subject = "libwayland-egl.so.1" },
+    { code = "SL105", subject = "libXrandr.so.2" },
+]
+
+[[case]]
+row = "dlopen: repacks with the three added and libXrandr dropped, none of those"
+source = "11-18-loaded-libs"
+artifacts = [
+    "gridcraft-0.19.1@b1099a74",
+    "deckcraft-0.18.1@f41ae047",
+    "cadcraft-0.20.1@74f87490",
+    "soundcraft-0.20.1@949dba0f",
+    "filmcraft-0.20.1@46a8d48e",
+]
+forbid = [
+    { code = "SL104", subject = "libxkbcommon-x11.so.0" },
+    { code = "SL104", subject = "libX11-xcb.so.1" },
+    { code = "SL104", subject = "libwayland-egl.so.1" },
+    { code = "SL105", subject = "libXrandr.so.2" },
+]
+
+[[case]]
+row = "dlopen: release photocraft 0.23.1 rpm, no SL104 for the X11 pair"
+source = "11-18-photocraft-5686-rocky9"
+artifacts = ["photocraft-0.23.1-linux-x86_64.rpm"]
+forbid = [
+    { code = "SL104", subject = "libxkbcommon-x11.so.0" },
+    { code = "SL104", subject = "libX11-xcb.so.1" },
+]
+
+[[case]]
+row = "dlopen: any of the above, never libXrandr from SL104"
+source = "11-18-loaded-libs"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "filmcraft-0.20.1@4136143c",
+    "gridcraft-0.19.1@b1099a74",
+    "deckcraft-0.18.1@f41ae047",
+    "cadcraft-0.20.1@74f87490",
+    "soundcraft-0.20.1@949dba0f",
+    "filmcraft-0.20.1@46a8d48e",
+    "photocraft-0.23.1-linux-x86_64.rpm",
+]
+forbid = [
+    { code = "SL104", subject = "libXrandr.so.2" },
+    { code = "SL104", subject = "libXrandr.so" },
+]
+
+[[case]]
+row = "dlopen: no SL104 for libxcb.so.1 on the FilmCraft repacks and photocraft 0.23.1"
+source = "PLAN § 5.2"
+artifacts = [
+    "filmcraft-0.20.1@4136143c",
+    "filmcraft-0.20.1@46a8d48e",
+    "photocraft-0.23.1-linux-x86_64.rpm",
+]
+forbid = [{ code = "SL104", subject = "libxcb.so.1" }]
+
+# Rule 6 follows hard requirements only, and these only recommend libX11-xcb or leave it out.
+[[case]]
+row = "dlopen: SL104 libxcb.so.1 on repacks that do not require libX11-xcb"
+source = "PLAN § 5.2"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "gridcraft-0.19.1@b1099a74",
+    "deckcraft-0.18.1@f41ae047",
+    "cadcraft-0.20.1@74f87490",
+    "soundcraft-0.20.1@949dba0f",
+]
+expect = [{ code = "SL104", subject = "libxcb.so.1", severity = "warning" }]
+
+[[case]]
+row = "dlopen: FilmCraft builds, NVIDIA libraries as info only"
+source = "11-18-loaded-libs"
+artifacts = ["filmcraft-0.20.1@4136143c", "filmcraft-0.20.1@46a8d48e"]
+expect = [
+    { code = "SL104", subject = "libcuda.so.1", severity = "info" },
+    { code = "SL104", subject = "libnvcuvid.so.1", severity = "info" },
+    { code = "SL104", subject = "libnvidia-encode.so.1", severity = "info" },
+]
+
+[[case]]
+row = "dlopen, unsettled: libdbus, named by all five GUIs and declared by none"
+source = "11-18-loaded-libs"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "filmcraft-0.20.1@4136143c",
+    "gridcraft-0.19.1@b1099a74",
+    "deckcraft-0.18.1@f41ae047",
+    "cadcraft-0.20.1@74f87490",
+    "soundcraft-0.20.1@949dba0f",
+    "filmcraft-0.20.1@46a8d48e",
+]
+unsettled = [{ code = "SL104", subject = "libdbus-1.so.3" }]
+
+[[case]]
+row = "dlopen, unsettled: VA-API in FilmCraft"
+source = "11-18-loaded-libs"
+artifacts = ["filmcraft-0.20.1@4136143c", "filmcraft-0.20.1@46a8d48e"]
+unsettled = [
+    { code = "SL104", subject = "libva.so.2" },
+    { code = "SL104", subject = "libva-drm.so.2" },
+]
+
+# SL2xx: glibc floor. A row that says "none" means no SL201, SL202 or SL203.
+
+[[case]]
+row = "glibc: release photocraft 0.23.1 rpm, SL201 (libm 2.35)"
+source = "11-18-photocraft-5686-rocky9"
+artifacts = ["photocraft-0.23.1-linux-x86_64.rpm"]
+complete = ["SL201", "SL202", "SL203"]
+expect = [{ code = "SL201", subject = "libm.so.6" }]
+
+[[case]]
+row = "glibc: release photocraft 0.8.2 and lightcraft 0.7.1 rpm, SL201"
+source = "10-14-opensuse-rpm"
+artifacts = ["photocraft-0.8.2-linux-x86_64.rpm", "lightcraft-0.7.1-linux-x86_64.rpm"]
+complete = ["SL201", "SL202", "SL203"]
+expect = [{ code = "SL201", subject = "libm.so.6" }]
+
+[[case]]
+row = "glibc: release vectorcraft 0.9.0 rpm, SL201"
+source = "10-11-vectorcraft-1275"
+artifacts = ["vectorcraft-0.9.0-linux-x86_64.rpm"]
+complete = ["SL201", "SL202", "SL203"]
+expect = [{ code = "SL201" }]
+
+[[case]]
+row = "glibc: release vectorcraft 0.10.0 rpm, SL203"
+source = "10-14-opensuse-rpm"
+artifacts = ["vectorcraft-0.10.0-linux-x86_64.rpm"]
+complete = ["SL201", "SL202", "SL203"]
+expect = [{ code = "SL203", subject = "libm.so.6" }]
+
+# pidfd_spawnp and pidfd_getpid, the symbols the evidence names, are libc's.
+[[case]]
+row = "glibc: release riscv64 debs, SL202 (2.35 < 2.39)"
+source = "10-21-riscv64-glibc-floor"
+artifacts = [
+    "filmcraft-0.10.0-linux-riscv64.deb",
+    "gridcraft-0.9.0-linux-riscv64.deb",
+    "soundcraft-0.10.0-linux-riscv64.deb",
+    "artcraft-launcher-0.6.1-linux-riscv64.deb",
+]
+complete = ["SL201", "SL202", "SL203"]
+expect = [{ code = "SL202", subject = "libc.so.6" }]
+
+[[case]]
+row = "glibc: release filmcraft 0.7.2 rpm (glibc >= 2.35), none"
+source = "10-14-opensuse-rpm"
+artifacts = ["filmcraft-0.7.2-linux-x86_64.rpm"]
+complete = ["SL201", "SL202", "SL203"]
+
+[[case]]
+row = "glibc: repack photocraft 0.23.1 @ 58ed6f70, none"
+source = "11-21-photocraft-5686-main-merge"
+artifacts = ["photocraft-0.23.1@58ed6f70"]
+complete = ["SL201", "SL202", "SL203"]
+
+[[case]]
+row = "glibc: the five 11-13 repacks, none"
+source = "11-13-install"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "filmcraft-0.20.1@4136143c",
+]
+complete = ["SL201", "SL202", "SL203"]
+
+[[case]]
+row = "glibc: release x86_64 debs of the riscv64 rows, none"
+source = "10-21-riscv64-glibc-floor"
+artifacts = [
+    "filmcraft-0.10.0-linux-x86_64.deb",
+    "gridcraft-0.9.0-linux-x86_64.deb",
+    "soundcraft-0.10.0-linux-x86_64.deb",
+    "artcraft-launcher-0.6.1-linux-x86_64.deb",
+]
+complete = ["SL201", "SL202", "SL203"]
+
+# SL301: base directories
+
+[[case]]
+row = "dirs: the nine 10-14 release rpms, SL301 x2"
+source = "10-14-opensuse-rpm"
+artifacts = [
+    "lightcraft-0.7.1-linux-x86_64.rpm",
+    "filmcraft-0.7.2-linux-x86_64.rpm",
+    "effectcraft-0.9.2-linux-x86_64.rpm",
+    "designcraft-0.8.0-linux-x86_64.rpm",
+    "pdfcraft-0.7.1-linux-x86_64.rpm",
+    "gridcraft-0.6.1-linux-x86_64.rpm",
+    "wordcraft-0.7.0-linux-x86_64.rpm",
+    "photocraft-0.8.2-linux-x86_64.rpm",
+    "vectorcraft-0.10.0-linux-x86_64.rpm",
+]
+complete = ["SL301"]
+expect = [
+    { code = "SL301", subject = "/usr/share/mime" },
+    { code = "SL301", subject = "/usr/share/mime/packages" },
+]
+
+[[case]]
+row = "dirs: the five latest release rpms, SL301 x2"
+source = "11-13-install"
+artifacts = [
+    "gridcraft-0.19.1-linux-x86_64.rpm",
+    "deckcraft-0.18.1-linux-x86_64.rpm",
+    "cadcraft-0.20.1-linux-x86_64.rpm",
+    "soundcraft-0.20.1-linux-x86_64.rpm",
+    "filmcraft-0.20.1-linux-x86_64.rpm",
+]
+complete = ["SL301"]
+expect = [
+    { code = "SL301", subject = "/usr/share/mime" },
+    { code = "SL301", subject = "/usr/share/mime/packages" },
+]
+
+[[case]]
+row = "dirs: the five 11-13 repacks, none"
+source = "11-06-mime-dirs, 11-13-install"
+artifacts = [
+    "gridcraft-0.19.1@1def9aa2",
+    "deckcraft-0.18.1@8a9159a4",
+    "cadcraft-0.20.1@04ed2f10",
+    "soundcraft-0.20.1@903bbf30",
+    "filmcraft-0.20.1@4136143c",
+]
+complete = ["SL301"]
+
+[[case]]
+row = "dirs: release wordcraft 0.16.0 rpm, the first with #5369, none"
+source = "11-06-mime-dirs"
+artifacts = [
+    "wordcraft-0.16.0-linux-x86_64.rpm",
+]
+complete = ["SL301"]
+
+[[case]]
+row = "dirs: any deb, SL301 never runs"
+source = "PLAN § 5.2"
+artifacts = [
+    "filmcraft-0.10.0-linux-riscv64.deb",
+    "filmcraft-0.10.0-linux-x86_64.deb",
+    "gridcraft-0.9.0-linux-riscv64.deb",
+    "gridcraft-0.9.0-linux-x86_64.deb",
+    "soundcraft-0.10.0-linux-riscv64.deb",
+    "soundcraft-0.10.0-linux-x86_64.deb",
+    "artcraft-launcher-0.6.1-linux-riscv64.deb",
+    "artcraft-launcher-0.6.1-linux-x86_64.deb",
+]
+complete = ["SL301"]

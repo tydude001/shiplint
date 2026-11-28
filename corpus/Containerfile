@@ -1,0 +1,5 @@
+# Tools for corpus/reference.sh. Build with: podman build --arch amd64 -f corpus/Containerfile
+FROM docker.io/library/debian@sha256:1c2fd3096624441883bc13fd646c376664b3ee8a990fde0f6246e567349512e9
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends rpm rpm2cpio cpio binutils squashfs-tools xz-utils zstd \
+ && rm -rf /var/lib/apt/lists/*

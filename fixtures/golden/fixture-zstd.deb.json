@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "shiplint",
+    "version": "0.1.0"
+  },
+  "path": "fixtures/pkg/fixture-zstd.deb",
+  "sha256": "fef89bccaef2727de49484948af00618b0d90c5eaef951a32d6596c4fb4fe472",
+  "format": "deb",
+  "arch": "amd64",
+  "compression": "zstd",
+  "relations": {
+    "requires": [
+      "libc6 (>= 2.36)",
+      "libvulkan1 | libegl1",
+      "libasound2"
+    ],
+    "pre_depends": [
+      "fixture-pre"
+    ],
+    "recommends": [
+      "libfixture-recommended",
+      "libfixture-other (<< 2)"
+    ],
+    "suggests": [
+      "libfixture-suggested"
+    ],
+    "supplements": [],
+    "enhances": [],
+    "provides": [
+      "fixture-virtual (= 1.0)"
+    ],
+    "conflicts": [
+      "fixture-rival"
+    ],
+    "obsoletes": [],
+    "breaks": [
+      "fixture-broken (<< 1.0)"
+    ],
+    "replaces": [
+      "fixture-old"
+    ]
+  },
+  "files": [
+    {
+      "path": "/usr",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/bin",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/bin/fixture",
+      "type": "file",
+      "mode": "0755",
+      "size": 14400
+    },
+    {
+      "path": "/usr/lib",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/lib/fixture",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/lib/fixture/helper",
+      "type": "file",
+      "mode": "4755",
+      "size": 14400
+    },
+    {
+      "path": "/usr/lib/fixture/libfixture.so",
+      "type": "symlink",
+      "mode": "0777",
+      "target": "libfixture.so.1"
+    },
+    {
+      "path": "/usr/lib/fixture/libfixture.so.1",
+      "type": "file",
+      "mode": "0644",
+      "size": 13840
+    },
+    {
+      "path": "/usr/share",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/share/applications",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/share/applications/fixture.desktop",
+      "type": "file",
+      "mode": "0644",
+      "size": 77
+    },
+    {
+      "path": "/usr/share/doc",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/share/doc/fixture",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/usr/share/doc/fixture/README",
+      "type": "file",
+      "mode": "0644",
+      "size": 25
+    },
+    {
+      "path": "/usr/share/doc/fixture/read mé.txt",
+      "type": "file",
+      "mode": "0600",
+      "size": 44
+    },
+    {
+      "path": "/var",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/var/lib",
+      "type": "dir",
+      "mode": "0755"
+    },
+    {
+      "path": "/var/lib/fixture",
+      "type": "dir",
+      "mode": "0750"
+    }
+  ],
+  "elf": [
+    {
+      "path": "/usr/bin/fixture",
+      "size": 14400,
+      "sha256": "c95a1828345ec78b015e0f23f895d60c14326995686fd5dfb1ae3d97016c1b42"
+    },
+    {
+      "path": "/usr/lib/fixture/helper",
+      "size": 14400,
+      "sha256": "c95a1828345ec78b015e0f23f895d60c14326995686fd5dfb1ae3d97016c1b42"
+    },
+    {
+      "path": "/usr/lib/fixture/libfixture.so.1",
+      "size": 13840,
+      "sha256": "005bac798f0aad3e2257166199ce80cf5b67c8baf374eea96b8ee8a597c4ceeb"
+    }
+  ],
+  "desktop": [
+    {
+      "path": "/usr/share/applications/fixture.desktop",
+      "content": "[Desktop Entry]\nType=Application\nName=Fixture\nExec=fixture %F\nTerminal=false\n"
+    }
+  ]
+}
