@@ -10,5 +10,6 @@ against what the ELF binaries actually need, per target distro.
   nowhere in this repo.** No status lines, TODO lists or progress notes in these files.
 - The replay corpus's expected findings come from recorded evidence. Never edit an expectation to
   match tool output; report the disagreement instead.
-- This repo is meant to go public: no personal details, hostnames, LAN IPs or private paths in
-  committed files.
+- This repo is public: a push to `origin` is mirrored to GitHub. No personal details, hostnames,
+  LAN IPs or private paths in committed files or commit messages. Never commit on the GitHub side,
+  by hand or from CI: the mirror overwrites it.

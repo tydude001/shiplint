@@ -318,7 +318,7 @@ Each milestone ends with one commit. Builds run with `nice 19` and one at a time
 - Done: each artifact takes under 10 s.
 - Done: the weekly table job runs once by hand and commits nothing when nothing changed.
 
-After M4 the owner decides on § 7.4 and § 7.5. v0.2 starts with the Action.
+After M4 the owner decides on § 7.5. v0.2 starts with the Action.
 
 ## 7. Calls for the owner
 
@@ -328,7 +328,6 @@ After M4 the owner decides on § 7.4 and § 7.5. v0.2 starts with the Action.
 - Licence: `MIT OR Apache-2.0`.
 - Go public after M3.
 - v0.1 is SL103–SL105, SL2xx and SL301. SL101, SL102 and SL401 are dropped (§ 2).
-- 7.5 is still open and is due after M4.
 - Before M0 there is one more condition: a GitHub search for a similar open-source project. If one exists, use it or contribute to it instead of building this.
 
 **7.1 Name.** Checked on 2026-11-27: crates.io, PyPI, npm, and GitHub repo search.
