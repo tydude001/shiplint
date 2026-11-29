@@ -358,6 +358,8 @@ After M4 the owner decides on § 7.5. v0.2 starts with the Action.
 - C. After upstream adopts it.
 
 **7.5 Offer it to the craft maintainers.**
+
+**Decided 2026-11-29: C for now.** No PR yet: upstream's release pipeline is changing fast and the five RPM soname PRs are unreviewed. Revisit A once they merge.
 - A. **After M4, a PR to `craft-common-actions`** (recommended). It adds an opt-in step to `release.yml` after nfpm runs, and downloads the binary checked by sha256.
 - B. Use `packaging-lint.yml`'s `extra-checks-script`. Not advised: that job lints sources before any package exists.
 - C. Don't offer it. Run it on each release and file what it finds.
